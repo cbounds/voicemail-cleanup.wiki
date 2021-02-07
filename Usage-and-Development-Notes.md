@@ -1,0 +1,10 @@
+Usage:
+
+Development notes:
+
+* Security: The Twilio SID and AUTH TOKEN are fed in by environment variables.
+If your development tool allows adding environment variables in config files it's a
+powerful convenience, but DO NOT check them in to the repository.
+Security products scan for this and you will get a hand-slap email plus Twilio will
+change the AUTH TOKEN.  Within about an hour.
+Go ahead - ask me how I know.
