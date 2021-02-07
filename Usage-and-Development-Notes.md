@@ -1,5 +1,11 @@
 Usage:
 
+voicemail-cleanup is run by the command line 'java -jar voicemail-cleanup'
+
+All input data is by environment variables.
+There is a Windows .bat file and a Linux shell script in the code tree which provide sample executions.
+The environment variables are:
+
 Development notes:
 
 * Security: The Twilio SID and AUTH TOKEN are fed in by environment variables.
