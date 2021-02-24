@@ -4,7 +4,25 @@ voicemail-cleanup is run by the command line 'java -jar voicemail-cleanup'
 
 All input data is by environment variables.
 There is a Windows .bat file and a Linux shell script in the code tree which provide sample executions.
-The environment variables are:
+There are four environment variables.  They are:
+
+TWILIO_ACCOUNT_SID=\<Account SID from the Twilio dashboard\>  
+TWILIO_AUTH_TOKEN=\<Auth Token from the Twilio dashboard\>  
+TWILIO_LOG=\<log file name\>  
+TWILIO_ERR=\<stderr file name\>  
+
+The log and stderr files must be writable by whatever account runs the cleanup job.
+Both files operate in append mode, so they must be rolled/cleaned up occasionally.
+If there is no log file or it can't be written, an error will be thrown.
+If there is no stderr file, the output will be directed to the shell, and then probably lost at the end of the run.
+
+Once the environment variables are set, the command:
+
+`java -jar voicemail-cleanup.jar`
+
+will run the cleanup.
+The output to both the shell and the log file is a listing of the recording SIDs, the age of the recording in days,
+and if that age is greater than 30, the word DELETING.
 
 Development notes:
 
