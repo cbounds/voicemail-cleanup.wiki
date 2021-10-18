@@ -24,6 +24,9 @@ will run the cleanup.
 The output to both the shell and the log file is a listing of the recording SIDs, the age of the recording in days,
 and if that age is greater than 30, the word DELETING.
 
+I have a Windows scheduled task to run this weekly.
+That should be often enough to manage recordings without being so often as to drive churn.
+
 Development notes:
 
 * Security: The Twilio SID and AUTH TOKEN are fed in by environment variables.
