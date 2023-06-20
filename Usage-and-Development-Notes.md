@@ -38,3 +38,19 @@ change the AUTH TOKEN.  Within about an hour.
 Go ahead - ask me how I know.
 
     I've also authorized GitGuardian, so spotting checked-in secrets should be even faster now.
+
+* When I originally set this project up I knew nothing about maven.
+It seemed to be a pretty good little dependency manager so I used it as such.
+I used the VSCODE Java plugin for compiles and packaging jar files, not maven (because I don't know much about maven and it was easier).
+For some reason I can't get that plugin to work right on my Linux box, so I had to learn more about maven including
+compiling and packaging.
+I finally got that right.  Sorry about the churn on git.
+I used maven to build the superstructure but I didn't know what I was doing (see above) so the group and artifact
+names are meaningless, and as they are incorporated in the jar file, it has a weird name too.
+
+    The maven build command must be issued in the artid directory of the project.  The command is:
+
+    mvn clean compile assembly:single
+
+    This will result in the jar file artid-1.0-SNAPSHOT-jar-with-dependencies.jar being created in the artid/target directory.
+Rename this to voicemail-cleanup.jar and then copy it to whatever is the ultimate installation directory.
