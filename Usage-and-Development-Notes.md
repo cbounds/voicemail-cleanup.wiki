@@ -54,3 +54,6 @@ names are meaningless, and as they are incorporated in the jar file, it has a we
 
     This will result in the jar file artid-1.0-SNAPSHOT-jar-with-dependencies.jar being created in the artid/target directory.
 Rename this to voicemail-cleanup.jar and then copy it to whatever is the ultimate installation directory.
+
+Note: it seems that the latest Java plugin has resolved my last issue.
+It's still nice to know how to do it in maven.
