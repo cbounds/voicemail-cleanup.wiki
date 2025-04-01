@@ -57,3 +57,5 @@ Rename this to voicemail-cleanup.jar and then copy it to whatever is the ultimat
 
      Note: it seems that the latest Java plugin has resolved my last issue.
 It's still nice to know how to do it in maven.
+
+     Note2: Recently the Java plugin has again stopped creating the jar, so maven is the way once again.
