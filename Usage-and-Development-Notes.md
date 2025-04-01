@@ -24,7 +24,7 @@ will run the cleanup.
 The output to both the shell and the log file is a listing of the recording SIDs, the age of the recording in days,
 and if that age is greater than 45, the word DELETING.
 
-I have a Windows scheduled task to run this weekly.
+I have a Linux cron job to run this weekly.
 That should be often enough to manage recordings without being so often as to drive churn.
 
 Development notes:
